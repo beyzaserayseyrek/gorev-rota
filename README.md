@@ -142,8 +142,9 @@ küçük bir taklididir. Bu sayede eklenti oyun açılmadan test edilebilir.
 
 ## 7. Sınırlar
 
-- **Gerçek oyunda henüz denenmedi.** Testler sahte bir oyun ortamında yapıldı. Arayüz numarası
-  (`GorevRota.toc`) tahminidir; oyundaki `/dump` sonucuna göre güncellenmelidir.
+- **Gerçek oyunda denendi:** WoW 12.1.7 (ücretsiz deneme, Exile's Reach adası). Eklenti yüklendi,
+  `/gr plan` paneli ATLAS rotasıyla açtı (`docs/ekran/05_panel.png`). Oyunun başındaki gemi gibi
+  özel bölgelerde oyun konum vermez; eklenti bunu "Konumun okunamadı" diye bildirir.
 - **Yalnızca bulunduğunuz kıta** planlanır. Gemi, portal, zeplin ve ışınlanma (hearthstone)
   kullanılmaz; başka kıtadaki duraklar "ulaşılamaz" diye ayrıca bildirilir.
 - **Mesafeler kuş uçuşudur.** Dağlar, sular ve yollar hesaba katılmaz. Yürüme hızı sabit 7 yard/sn

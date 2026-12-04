@@ -10,7 +10,7 @@ Mac'te ekran görüntüsü: **⌘ + Shift + 4**, sonra alanı seçin (dosya masa
 | `02_java_karsilastirma.png` | `sh tests/java_karsilastir.sh` çıktısı ("aynı") | alınacak |
 | `03_addons_listesi.png` | Karakter ekranında AddOns listesinde GörevRota | oyunda alınacak |
 | `04_dump.png` | `/dump C_QuestLog.GetQuestsOnMap(...)` çıktısı | oyunda alınacak |
-| `05_panel.png` | `/gr plan` sonrası oklarla sıralı panel | oyunda alınacak |
+| `05_panel.png` | `/gr plan` sonrası oklarla sıralı panel | var (yakın hâli: `05_panel_yakin.png`) |
 | `06_yon_oku.png` | Sıradaki durağı gösteren yön oku | oyunda alınacak |
 | `07_liste.png` | `/gr list` çıktısı sohbet penceresinde | oyunda alınacak |
 | `08_guncelleme.png` | Görev alındıktan/bittikten sonra kendiliğinden güncellenen panel | oyunda alınacak |
