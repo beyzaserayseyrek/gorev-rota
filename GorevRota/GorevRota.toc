@@ -1,4 +1,4 @@
-## Interface: 120000, 120001, 120005, 120007
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107
 ## Title: GörevRota
 ## Notes: Gorev duraklarini ATLAS algoritmasiyla siralar
 ## Author: Beyza Seray Seyrek
