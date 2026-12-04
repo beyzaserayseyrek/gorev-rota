@@ -14,3 +14,4 @@ Mac'te ekran görüntüsü: **⌘ + Shift + 4**, sonra alanı seçin (dosya masa
 | `06_yon_oku.png` | Sıradaki durağı gösteren yön oku | oyunda alınacak |
 | `07_liste.png` | `/gr list` çıktısı sohbet penceresinde | oyunda alınacak |
 | `08_guncelleme.png` | Görev alındıktan/bittikten sonra kendiliğinden güncellenen panel | oyunda alınacak |
+| `09_gorev_kutugu_ve_panel.png` | Oyunun görev kütüğü (L) ve yanında ATLAS paneli; sohbette "2 adım planlandı (ATLAS ile)" | var |
